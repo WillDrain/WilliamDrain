@@ -1,21 +1,20 @@
-## Hello I'm William Drain
-<a href="https://www.linkedin.com/in/william-drain-749813328"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+# William Drain
 
-I am currently a junior at Rowan University pursing a degree in Computer Science. I have a profound interest in technology and a dedication to solving complex problems.
+Full-stack developer in the Philadelphia area. I build and maintain websites for small businesses and graduated from Rowan University with a B.S. in Computer Science in May 2026.
 
-## Objective
+[Portfolio](https://willdrain.dev) · [LinkedIn](https://www.linkedin.com/in/william-drain) · [Email](mailto:drain.william@gmail.com)
 
-My journey in computer science has led me to develop a passion for cybersecurity, I am eager to transiton into this field, specifically aiming for an internship opportunity for summer 2025.
+## Start with Tide & Table
 
-## Skills
+Years working in restaurants shaped my first reservation app. A guest needs a simple booking form. Staff need a reliable way to see what came in.
 
-## Tools
+[Tide & Table](https://github.com/WillDrain/restaurant-concept-demo) connects those two views with a Next.js API, Zod validation, Prisma and PostgreSQL. To follow a booking through the app, start with the [reservation handler](https://github.com/WillDrain/restaurant-concept-demo/blob/HEAD/app/api/reservations/route.ts). It checks the date and party size on the server before saving the reservation.
 
-## Certifications 
-<div>
-  <img src="https://img.shields.io/badge/-Security%2B-FF0000?&style=for-the-badge&logo=CompTIA&logoColor=white" />
+## Client work
 
-</div>
+- [King Sauce](https://www.king-sauce.com) — I built and maintain the production site, including a store finder, analytics and automated checks for site changes.
+- [Jones Pressure Washing](https://jonespressurewashnj.com) — I built a mobile-friendly site where homeowners can review completed jobs and call the business directly.
 
-## Projects
+I’m looking for a full-time full-stack engineering role. I work primarily in TypeScript, React, Next.js and PostgreSQL, and have contributed to a shared Python and Django codebase.
 
+[Portfolio source](https://github.com/WillDrain/willdrain-site) · CompTIA Security+
